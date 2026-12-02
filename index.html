@@ -7,13 +7,13 @@
     <style>
         body {
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-            background-color: #ffffff;
+            background-color: #1c2733; /* Темный фон как в Telegram Web */
             display: flex;
             justify-content: center;
             align-items: center;
             height: 100vh;
             margin: 0;
-            color: #000;
+            color: #ffffff;
         }
         .container {
             width: 320px;
@@ -21,16 +21,16 @@
             text-align: center;
         }
         .logo {
-            width: 120px;
+            width: 100px;
             margin-bottom: 20px;
         }
         h2 {
-            font-size: 22px;
+            font-size: 24px;
             margin-bottom: 10px;
             font-weight: 500;
         }
         p {
-            color: #707579;
+            color: #aebac1;
             font-size: 15px;
             margin-bottom: 30px;
             line-height: 1.4;
@@ -39,20 +39,22 @@
             width: 100%;
             padding: 12px 15px;
             margin-bottom: 15px;
-            border: 1px solid #dadce0;
+            border: none;
             border-radius: 8px;
             font-size: 16px;
             outline: none;
             box-sizing: border-box;
-            transition: border-color 0.2s;
+            background-color: #2b3642; /* Цвет полей ввода */
+            color: #ffffff;
+            transition: background-color 0.2s;
         }
         input:focus {
-            border-color: #2b8fd6;
+            background-color: #35404d;
         }
         button {
             width: 100%;
             padding: 12px;
-            background-color: #2b8fd6; /* Официальный синий цвет Telegram */
+            background-color: #5288c1; /* Официальный синий цвет кнопок Telegram */
             color: white;
             border: none;
             border-radius: 8px;
@@ -62,19 +64,19 @@
             transition: background-color 0.2s;
         }
         button:hover {
-            background-color: #267ab8;
+            background-color: #4674a3;
         }
         .footer {
             margin-top: 20px;
             font-size: 13px;
-            color: #707579;
+            color: #aebac1;
         }
     </style>
 </head>
 <body>
     <div class="container">
         <!-- Логотип Telegram (SVG) -->
-        <svg class="logo" viewBox="0 0 24 24" fill="#2b8fd6" xmlns="http://www.w3.org/2000/svg">
+        <svg class="logo" viewBox="0 0 24 24" fill="#5288c1" xmlns="http://www.w3.org/2000/svg">
             <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.14 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.6-.75-.88-.58-1.38-.94-2.23-1.5-.99-.63-.35-1.04.22-1.64.15-.15 2.73-2.5 2.78-2.72.01-.05.01-.1-.01-.14-.04-.04-.1-.02-.14-.01-.06.01-1.02.65-2.87 1.92-1.72 1.19-3.02 1.77-3.9 1.73-.92-.04-2.12-.52-3.16-1.44-1.22-1.08-1.92-2.45-1.95-2.52-.03-.07-.01-.14.04-.19.05-.05.12-.08.18-.11.06-.03 1.3-.58 3.92-1.65 2.62-1.07 3.92-1.58 4.15-1.66.23-.08.44-.02.56.15.11.17.1.4.08.58z"/>
         </svg>
 
